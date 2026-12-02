@@ -1,7 +1,15 @@
+
 Hello this the first session for Web team.
 
 
 
 Source Control Course: 
 
---> Git and GitHub Intro 
+--> Git and GitHub Intro
+
+
+New changes to be commited.
+
+
+
+Stay tuned....  
