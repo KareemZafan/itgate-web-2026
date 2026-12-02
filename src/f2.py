@@ -1,0 +1,4 @@
+
+## print the fifth multiplier
+for i in range (1,100):
+    print(i * 5)

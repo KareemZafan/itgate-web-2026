@@ -1,0 +1,7 @@
+Hello this the first session for Web team.
+
+
+
+Source Control Course: 
+
+--> Git and GitHub Intro 
